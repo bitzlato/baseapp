@@ -21295,9 +21295,11 @@ __metadata:
   linkType: hard
 
 "ua-parser-js@npm:^0.7.19":
-  version: 0.7.23
-  resolution: "ua-parser-js@npm:0.7.23"
-  checksum: ccf0d98c1e1d02e31edae55adbc85c88b01a9499bbad4e159ecd0787aafd68bd63c40cac2bab6a7899fbab4f92347132b53e66d60140d81cda51f12ec56b0cc6
+  version: 0.7.42
+  resolution: "ua-parser-js@npm:0.7.42"
+  bin:
+    ua-parser-js: script/cli.js
+  checksum: 2739d636b567ccee904d3d25b64a41e0460cafbd380fa764a4e43d53e643a92f7ed8502ea8ea0c4460ca2a55bb4485433fc8e643dbee9dfd43312c3d37acb3c0
   languageName: node
   linkType: hard
 
